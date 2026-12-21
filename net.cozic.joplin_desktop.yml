@@ -102,8 +102,8 @@ modules:
 
     sources:
       - type: archive
-        url: https://github.com/laurent22/joplin/archive/v3.7.24.tar.gz
-        sha256: 8d9de9ef14528259f182883a90f63f3ad4d7d44011e2c278496f958cb73cdf4d
+        url: https://github.com/laurent22/joplin/archive/v3.7.27.tar.gz
+        sha256: fff3a077a8e1309a87c87c3da2128ed815206e8363c524a986d1338f94387823
         x-checker-data:
           type: json
           url: https://api.github.com/repos/laurent22/joplin/releases/latest
@@ -144,8 +144,8 @@ modules:
       - install -Dm644 *.jpl -t /app/joplin-desktop/resources/build/defaultPlugins
     sources:
       - type: file
-        url: https://github.com/JackGruber/joplin-plugin-backup/releases/download/v1.5.1/io.github.jackgruber.backup.jpl
-        sha256: 21c8a86849aeeb2a2ebe717a7a5e97811f434d30574eb9a04cc29b692c7963dd
+        url: https://github.com/JackGruber/joplin-plugin-backup/releases/download/v1.6.0/io.github.jackgruber.backup.jpl
+        sha256: 8e25344c8c7552a3cad76b282e5d18afc19a73df58fab6570cb6def71a8af6a2
         x-checker-data:
           type: json
           url: https://api.github.com/repos/JackGruber/joplin-plugin-backup/releases/latest
